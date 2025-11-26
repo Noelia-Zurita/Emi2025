@@ -1,0 +1,27 @@
+{
+    "clientes": [
+        {
+            "nombre": "Nooa",
+            "telefono": "12345678",
+            "email": "No@",
+            "id_cliente": 1
+        }
+    ],
+    "turnos": [
+        {
+            "id_turno": 1,
+            "cliente": {
+                "nombre": "Nooa",
+                "telefono": "12345678",
+                "email": "No@",
+                "id_cliente": 1
+            },
+            "fecha": "30/11",
+            "hora": "12:00",
+            "servicio": "tintura y barba",
+            "estado": "pendiente"
+        }
+    ],
+    "proximo_id_turno": 2,
+    "proximo_id_cliente": 2
+}
